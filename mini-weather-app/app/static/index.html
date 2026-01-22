@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Weather App</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .box { padding: 15px; border: 1px solid #aaa; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <h1>Weather App</h1>
+
+    <div class="box">
+        <h2>1. Statistici temperaturi</h2>
+        <input id="tempList" placeholder="ex: 10, 12.5, 20">
+        <button onclick="sendStats()">Calculează</button>
+        <pre id="statsResult"></pre>
+    </div>
+
+    <div class="box">
+        <h2>2. Conversie temperatură</h2>
+        <input id="value" placeholder="Valoare">
+        <select id="unit">
+            <option value="F">C → F</option>
+            <option value="C">F → C</option>
+        </select>
+        <button onclick="convert()">Converteste</button>
+        <pre id="convertResult"></pre>
+    </div>
+
+    <div class="box">
+        <h2>3. Predicție vreme</h2>
+        <input id="predictTemp" placeholder="Temperatură (°C)">
+        <button onclick="predict()">Prezice</button>
+        <pre id="predictResult"></pre>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
